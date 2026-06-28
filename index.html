@@ -3,161 +3,316 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Cebernet - Soluciones tecnológicas modernas con estilo azul y minimalista.">
-  <title>Cebernet | Tecnología Avanzada</title>
+  <meta name="description" content="Cebernet - Soluciones informáticas de infraestructura, redes, CCTV y soporte técnico profesional en Bogotá.">
+  <title>Cebernet | Soluciones Informáticas Profesionales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/ncxYbzdB/logo.png">
 </head>
 <body>
-  <!-- Encabezado principal: aquí se muestra la marca y el menú principal -->
-  <header class="site-header">
+
+<header class="site-header">
     <div class="container header-inner">
       <div class="brand">
-        <span class="brand-mark">C</span>
-        <div>
+        <span class="brand-mark"><img src="https://i.postimg.cc/ncxYbzdB/logo.png" alt="Infraestructura Tecnológica Cebernet"></span>
+        <div class="brand-text">
           <h1>Cebernet</h1>
-          <p>Transformando tecnología en ventajas reales</p>
+          <p>Infraestructura & Soporte Tecnológico</p>
         </div>
       </div>
+      
       <nav class="main-nav" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#tecnologias">Tecnologías</a>
-        <a href="#nosotros">Nosotros</a>
-        <a href="#contacto">Contacto</a>
+        <div class="nav-links-wrapper">
+          <a href="#hero" class="nav-link">Inicio</a>
+          <a href="#nosotros" class="nav-link">Nosotros</a>
+          <a href="#servicios" class="nav-link">Servicios</a>
+          <a href="#como-trabajamos" class="nav-link">Proceso</a>
+        </div>
+        <button id="openFormNav" class="btn-nav-action">
+          <i class='bx bx-rocket'></i> Solicitar Servicio
+        </button>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Sección principal: mensaje de bienvenida y llamada a la acción -->
-    <section class="hero">
-      <div class="hero-overlay"></div>
-      <!-- Esta imagen se carga desde la ruta local especificada -->
+    <section id="hero" class="hero">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">CEBERNET</span>
-          <h2>Diseñamos experiencias tecnológicas con precisión azul.</h2>
-          <p>Servicios de desarrollo, infraestructura y ciberseguridad pensados para empresas que buscan crecer con confianza en un mundo digital sofisticado.</p>
+        <div class="hero-copy" data-aos="fade-right" data-aos-duration="1000">
+          <span class="eyebrow"><i class='bx bx-shield-quarter'></i> Soporte Confiable</span>
+          <h2>Infraestructura tecnológica que impulsa tu entorno</h2>
+          <p>Especialistas en mantenimiento preventivo, redes estructuradas, sistemas de videovigilancia CCTV y optimización de conectividad en Bogotá.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#servicios">Explorar servicios</a>
-            <a class="btn btn-secondary" href="#contacto">Solicitar propuesta</a>
+            <button id="openFormHero" class="btn btn-primary">
+              <i class='bx bx-file-blank'></i> Iniciar Solicitud
+            </button>
+            <a class="btn btn-secondary" href="https://wa.me/573123840724" target="_blank" rel="noreferrer">
+              <i class='bx bxl-whatsapp'></i> WhatsApp Directo
+            </a>
           </div>
         </div>
-        <div class="hero-media">
-          <img src="file:///C:/Users/Jean%20Paul/Documents/01-LOBOLINK/03-agencia/cebernet/hero-image.png" alt="Ilustración tecnológica de Cebernet" class="hero-image">
-        </div>
-        <div class="hero-card">
-          <div class="hero-card-top">
-            <span>Últimas implementaciones</span>
-            <strong>Redes seguras + desarrollo ágil</strong>
-          </div>
-          <div class="hero-card-list">
-            <div>
-              <strong>99.9%</strong>
-              <p>Disponibilidad garantizada</p>
-            </div>
-            <div>
-              <strong>3x</strong>
-              <p>Optimización de procesos</p>
-            </div>
+        <div class="hero-media" data-aos="fade-left" data-aos-duration="1000">
+          <div class="hero-image-wrapper">
+            <img src="https://i.postimg.cc/ncxYbzdB/logo.png" alt="Infraestructura Tecnológica Cebernet" class="hero-image">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sección de servicios: se muestran las ofertas principales de la empresa -->
-    <section id="servicios" class="section services">
-      <div class="container section-heading">
-        <p class="section-eyebrow">Servicios avanzados</p>
-        <h3>Soluciones completas para tu empresa</h3>
+    <section id="enfoque" class="section slogan">
+      <div class="container section-heading" data-aos="fade-up">
+        <p class="section-eyebrow">¿Por qué Cebernet?</p>
+        <h3>Ingeniería y soluciones a tu medida</h3>
       </div>
-      <div class="service-grid">
-        <article class="service-card glass-card">
-          <div class="service-icon">🖥️</div>
-          <h4>Desarrollo Web y Apps</h4>
-          <p>Interfaces modernas, performance óptima y experiencia de usuario de alto impacto.</p>
+      <div class="container slogan-list">
+        <article class="slogan-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon"><i class='bx bx-check-shield'></i></div>
+          <h4>Seguridad y Respaldo</h4>
+          <p>Protegemos tu infraestructura lógica y física con estándares profesionales.</p>
         </article>
-        <article class="service-card glass-card">
-          <div class="service-icon">☁️</div>
-          <h4>Infraestructura Cloud</h4>
-          <p>Arquitecturas escalables y seguras, listas para crecer con tu negocio.</p>
+        <article class="slogan-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon"><i class='bx bx-time-five'></i></div>
+          <h4>Respuesta Eficiente</h4>
+          <p>Minimizamos tiempos de inactividad con soporte técnico oportuno.</p>
         </article>
-        <article class="service-card glass-card">
-          <div class="service-icon">🔐</div>
-          <h4>Ciberseguridad</h4>
-          <p>Protección integral para datos, redes y sistemas críticos.</p>
-        </article>
-        <article class="service-card glass-card">
-          <div class="service-icon">⚙️</div>
-          <h4>Consultoría TI</h4>
-          <p>Asesoría estratégica para decisiones tecnológicas más inteligentes.</p>
+        <article class="slogan-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-icon"><i class='bx bx-analyse'></i></div>
+          <h4>Conexión Óptima</h4>
+          <p>Diseño y despliegue de redes de alta velocidad estables y escalables.</p>
         </article>
       </div>
     </section>
 
-    <!-- Sección de tecnologías: lista de herramientas que utiliza el equipo -->
-    <section id="tecnologias" class="section technologies">
-      <div class="container">
-        <div class="tech-intro">
-          <p class="section-eyebrow">Tecnología en el centro</p>
-          <h3>Plataformas y herramientas que dominamos</h3>
-        </div>
-        <div class="tech-grid">
-          <span>React</span>
-          <span>Node.js</span>
-          <span>Docker</span>
-          <span>AWS</span>
-          <span>Python</span>
-          <span>Next.js</span>
-          <span>Figma</span>
-          <span>GitHub</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sección sobre la empresa: misión, experiencia y resultados -->
     <section id="nosotros" class="section about">
       <div class="container about-grid">
-        <div>
+        <div class="about-text" data-aos="fade-right">
           <p class="section-eyebrow">Quiénes somos</p>
-          <h3>Equipo de expertos en tecnología con visión de futuro</h3>
-          <p>Cebernet combina diseño, desarrollo y operaciones para entregar proyectos tecnológicos confiables, rápidos y con una estética profesional en tonos azules.</p>
+          <h3>Aliados estratégicos en soporte e infraestructura</h3>
+          <p>En <strong>Cebernet</strong> facilitamos la adopción y estabilidad tecnológica para hogares, oficinas y comercios. Nos enfocamos en ofrecer un diagnóstico transparente combinado con herramientas avanzadas para garantizar la continuidad operativa de tus equipos y redes.</p>
+          <div class="about-features">
+            <div class="about-feature-item"><i class='bx bx-badge-check'></i> Diagnóstico técnico profesional</div>
+            <div class="about-feature-item"><i class='bx bx-badge-check'></i> Cobertura estratégica en Bogotá</div>
+          </div>
         </div>
-        <div class="stats-grid">
+        <div class="about-stats" data-aos="fade-left">
           <div class="stat-card">
-            <strong>12+</strong>
-            <p>Años de experiencia</p>
+            <strong>100%</strong>
+            <p>Trabajos Garantizados</p>
           </div>
           <div class="stat-card">
-            <strong>80%</strong>
-            <p>Reducción de tiempos de entrega</p>
-          </div>
-          <div class="stat-card">
-            <strong>100+</strong>
-            <p>Proyectos realizados</p>
+            <strong>+24/7</strong>
+            <p>Monitoreo en Proyectos CCTV</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sección de contacto: información de contacto directa para clientes -->
-    <section id="contacto" class="section contact">
-      <div class="container contact-card">
-        <div>
-          <p class="section-eyebrow">Hablemos</p>
-          <h3>Impulsa tu proyecto con tecnología real</h3>
-          <p>Contáctanos y recibe una propuesta especializada en soluciones digitales.</p>
+    <section id="servicios" class="section services">
+      <div class="container section-heading" data-aos="fade-up">
+        <p class="section-eyebrow">Especialidades</p>
+        <h3>Servicios de TI integrales</h3>
+      </div>
+      <div class="container service-grid">
+        
+        <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon"><i class='bx bx-laptop'></i></div>
+          <h4>Mantenimiento de Equipos</h4>
+          <p>Optimización, limpieza lógica y reparación de hardware para computadores portátiles y de escritorio.</p>
+          <ul class="service-features-list">
+            <li><i class='bx bx-chevron-right'></i> Diagnóstico profundo</li>
+            <li><i class='bx bx-chevron-right'></i> Limpieza térmica y física</li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon"><i class='bx bx-window-alt'></i></div>
+          <h4>Sistemas Operativos</h4>
+          <p>Formateo seguro, instalación de software esencial, configuración de controladores y eliminación de malware.</p>
+          <ul class="service-features-list">
+            <li><i class='bx bx-chevron-right'></i> Respaldo de datos (Backup)</li>
+            <li><i class='bx bx-chevron-right'></i> Licenciamiento y puesta a punto</li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon"><i class='bx bx-chip'></i></div>
+          <h4>Repotenciación (Upgrades)</h4>
+          <p>Ampliación de almacenamiento a unidades de estado sólido (SSD) y memoria RAM para maximizar la velocidad.</p>
+          <ul class="service-features-list">
+            <li><i class='bx bx-chevron-right'></i> Migración de sistemas sin pérdida</li>
+            <li><i class='bx bx-chevron-right'></i> Extensión de vida útil del hardware</li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon"><i class='bx bx-video'></i></div>
+          <h4>Sistemas CCTV</h4>
+          <p>Diseño e instalación de circuitos cerrados de televisión para el monitoreo en tiempo real desde dispositivos móviles.</p>
+          <ul class="service-features-list">
+            <li><i class='bx bx-chevron-right'></i> Configuración remota en smartphones</li>
+            <li><i class='bx bx-chevron-right'></i> Alta definición y almacenamiento fluido</li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-icon"><i class='bx bx-git-branch'></i></div>
+          <h4>Cableado Estructurado</h4>
+          <p>Organización, peinado e instalación de redes profesionales bajo normas técnicas y etiquetado preciso.</p>
+          <ul class="service-features-list">
+            <li><i class='bx bx-chevron-right'></i> Montaje de Patch Panels y Racks</li>
+            <li><i class='bx bx-chevron-right'></i> Certificación y orden estructural</li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="service-icon"><i class='bx bx-wifi'></i></div>
+          <h4>Conectividad y Redes</h4>
+          <p>Configuración avanzada de switches, routers empresariales, repetidores y redes internas estables.</p>
+          <ul class="service-features-list">
+            <li><i class='bx bx-chevron-right'></i> Segmentación y ampliación Wi-Fi</li>
+            <li><i class='bx bx-chevron-right'></i> Traslado de puntos de internet</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="como-trabajamos" class="section process">
+      <div class="container section-heading" data-aos="fade-up">
+        <p class="section-eyebrow">Flujo operativo</p>
+        <h3>Proceso transparente paso a paso</h3>
+      </div>
+      <div class="container process-list">
+        <div class="process-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="process-step">01</div>
+          <h4>Contacto</h4>
+          <p>Nos describes tu necesidad o fallo técnico vía canales digitales.</p>
         </div>
-        <a class="btn btn-primary" href="mailto:info@cebernet.com">info@cebernet.com</a>
+        <div class="process-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="process-step">02</div>
+          <h4>Evaluación</h4>
+          <p>Realizamos un diagnóstico pormenorizado de los equipos o la locación.</p>
+        </div>
+        <div class="process-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="process-step">03</div>
+          <h4>Despliegue</h4>
+          <p>Ejecutamos los ajustes técnicos con herramientas profesionales.</p>
+        </div>
+        <div class="process-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="process-step">04</div>
+          <h4>Garantía</h4>
+          <p>Validamos el correcto funcionamiento junto a ti y entregamos conformidad.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sectores" class="section sectors">
+      <div class="container section-heading" data-aos="fade-up">
+        <p class="section-eyebrow">Sectores de Atención</p>
+        <h3>Soluciones adaptadas a cada entorno</h3>
+      </div>
+      <div class="container sector-list" data-aos="fade-up">
+        <span><i class='bx bx-home-alt'></i> Hogares</span>
+        <span><i class='bx bx-briefcase'></i> Oficinas & Empresas</span>
+        <span><i class='bx bx-store'></i> Locales Comerciales</span>
+        <span><i class='bx bx-buildings'></i> Consultorios e Instituciones</span>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact" data-aos="fade-up">
+      <div class="container contact-card">
+        <div class="contact-info">
+          <p class="section-eyebrow">¿Interrupción técnica o nuevo proyecto?</p>
+          <h3>Optimicemos tu tecnología hoy mismo</h3>
+          <p>Agenda una revisión técnica o solicita tu cotización de cableado y cámaras sin compromiso.</p>
+        </div>
+        <div class="contact-action">
+          <button id="openFormFooter" class="btn btn-primary btn-lg">
+            <i class='bx bx-spreadsheet'></i> Agendar Revisión
+          </button>
+        </div>
       </div>
     </section>
   </main>
 
+  <div id="contactModal" class="custom-modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close-btn">&times;</button>
+      <div class="modal-header">
+        <h3><i class='bx bx-paper-plane'></i> Solicitar Soporte Técnico</h3>
+        <p>Déjanos tus datos de contacto y requerimiento para asignarte un ingeniero.</p>
+      </div>
+      
+      <form id="sheetContactForm" class="modal-form">
+        <div class="form-group">
+          <label for="clientName">Nombre Completo *</label>
+          <input type="text" id="clientName" name="nombre" required placeholder="Ej. Juan Pérez">
+        </div>
+        
+        <div class="form-group">
+          <label for="clientPhone">Teléfono / WhatsApp *</label>
+          <input type="tel" id="clientPhone" name="telefono" required placeholder="Ej. 3123840724">
+        </div>
+        
+        <div class="form-group">
+          <label for="clientEmail">Correo Electrónico</label>
+          <input type="email" id="clientEmail" name="correo" placeholder="Ej. nombre@correo.com">
+        </div>
+        
+        <div class="form-group">
+          <label for="serviceType">Servicio Requerido *</label>
+          <select id="serviceType" name="servicio" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="Mantenimiento de Equipos">Mantenimiento de Equipos</option>
+            <option value="Sistemas Operativos">Sistemas Operativos / Formateo</option>
+            <option value="Repotenciación Upgrades">Repotenciación (SSD / RAM)</option>
+            <option value="Sistemas CCTV">Cámaras de Seguridad CCTV</option>
+            <option value="Cableado Estructurado">Cableado Estructurado / Racks</option>
+            <option value="Conectividad y Redes">Redes y Wi-Fi</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="clientMessage">Detalles del Requerimiento *</label>
+          <textarea id="clientMessage" name="mensaje" rows="3" required placeholder="Describe brevemente el fallo o proyecto..."></textarea>
+        </div>
+        
+        <button type="submit" id="submitFormBtn" class="btn btn-primary btn-block">
+          <i class='bx bx-send'></i> Enviar Solicitud
+        </button>
+      </form>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 Cebernet. Innovación tecnológica en tonos azules.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>CEBERNET</strong>
+          <p>Soluciones Informáticas de Infraestructura</p>
+        </div>
+        <div class="footer-contacts">
+          <p><i class='bx bx-map'></i> Bogotá, Colombia</p>
+          <p><i class='bx bx-phone'></i> 312 384 0724</p>
+          <p><i class='bx bx-envelope'></i> <a href="mailto:cebernet25@gmail.com">cebernet25@gmail.com</a></p>
+        </div>
+        <div class="footer-socials">
+          <a href="https://instagram.com/cebernet.web" target="_blank" rel="noreferrer"><i class='bx bxl-instagram'></i></a>
+          <a href="#" target="_blank" rel="noreferrer"><i class='bx bxl-facebook-circle'></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cebernet. Todos los derechos reservados.</p>
+      </div>
     </div>
   </footer>
 
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/form.js"></script>
 </body>
 </html>
